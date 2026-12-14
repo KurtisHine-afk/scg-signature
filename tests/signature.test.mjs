@@ -26,7 +26,7 @@ const ASSET_SHA256 = {
 
 const KURTIS_TEXT = [
   "Kurtis C. Hine, Sr.",
-  "Founder and CEO | Spartan Capital Group",
+  "Founder & CEO | Spartan Capital Group",
   ADDRESS,
   "Direct 248-525-4050 | Toll-free 800-340-9118",
   "Kurtis.Hine@thespartancapitalgroup.com",
@@ -278,7 +278,7 @@ async function main() {
       if (!doc.includes(html)) throw new Error("downloaded document lost the signature table");
 
       const preview = await evaljs("document.getElementById('sig').innerText");
-      for (const bit of ["Kurtis C. Hine, Sr.", "Founder and CEO", "Spartan Capital Group", ADDRESS, "Spartan Strategies", "Vitarmis", "Spartan Advisory Solutions", "Healthcare Talent"]) {
+      for (const bit of ["Kurtis C. Hine, Sr.", "Founder & CEO", "Spartan Capital Group", ADDRESS, "Spartan Strategies", "Vitarmis", "Spartan Advisory Solutions", "Healthcare Talent"]) {
         if (!preview.includes(bit)) throw new Error("preview missing " + bit);
       }
       if (preview.includes("PLACING PEOPLE FIRST") || preview.includes("OUR FAMILY") || preview.includes("North American")) {
